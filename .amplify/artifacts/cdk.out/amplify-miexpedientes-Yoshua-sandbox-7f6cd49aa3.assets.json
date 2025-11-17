@@ -1,0 +1,20 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "409c4ec7a43f703e40b0f56011867005b02fbd46da28cd2404d38b0d6c417f1e": {
+      "displayName": "amplify-miexpedientes-Yoshua-sandbox-7f6cd49aa3 Template",
+      "source": {
+        "path": "amplify-miexpedientes-Yoshua-sandbox-7f6cd49aa3.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-9c01e3ed": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "409c4ec7a43f703e40b0f56011867005b02fbd46da28cd2404d38b0d6c417f1e.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
